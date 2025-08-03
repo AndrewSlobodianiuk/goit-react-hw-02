@@ -1,0 +1,12 @@
+#root {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  padding-top: 60px;
+}
+hr {
+  width: 50%;
+  height: 1px;
+  border: none;
+  background-color: blue;
+}

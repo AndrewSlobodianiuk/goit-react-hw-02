@@ -1,0 +1,37 @@
+.table {
+  width: 50%;
+  margin: 50px auto;
+  border-collapse: collapse;
+  border: 1px #000000 solid;
+  font-weight: bold;
+}
+
+.th {
+  color: #ffffff;
+  background: #343434;
+  border: 1px solid #000000;
+  padding: 8px 24px;
+}
+
+.td {
+  border: 1px solid #000000;
+  padding: 8px 24px;
+  text-transform: capitalize;
+  text-align: center;
+}
+
+.tr {
+  color: #000000;
+}
+
+.tr:nth-child(odd) {
+  background: #efefef;
+}
+
+.tr:nth-child(even) {
+  background: #bfbfbf;
+}
+
+.type {
+  text-transform: capitalize;
+}

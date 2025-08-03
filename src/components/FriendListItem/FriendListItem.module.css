@@ -1,0 +1,26 @@
+.item {
+  padding: 10px;
+  border: 1px solid;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.avatar {
+  border-radius: 50%;
+}
+
+.name {
+  font-weight: bold;
+}
+
+.status {
+  font-size: 14px;
+}
+
+.online {
+  color: green;
+}
+
+.offline {
+  color: red;
+}
